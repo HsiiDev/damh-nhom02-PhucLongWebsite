@@ -1,0 +1,13 @@
+:root {
+  --green-900: #0b3d24;
+  --green-700: #0b5c36;
+  --green-600: #0d6e40;
+  --gold: #e7c873;
+  --cream: #faf8f2;
+  --tint: #f4f6ef;
+  --text: #1f2620;
+  --muted: #667066;
+  --red: #c0392b;
+  --radius: 10px;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}

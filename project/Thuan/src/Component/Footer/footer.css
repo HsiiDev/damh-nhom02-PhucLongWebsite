@@ -1,0 +1,151 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* --- ĐỊNH DẠNG CHUNG CỦA FOOTER --- */
+.main-footer {
+    width: 100%;
+}
+
+/* Container dùng chung giúp căn chỉnh nội dung thẳng hàng với Header (1400px) */
+.main-footer .footer-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+}
+
+/* --- PHẦN KHỐI TRÊN (MÀU XANH LÁ) --- */
+.footer-top {
+    background-color: #0c513f; /* Màu xanh lá cây đậm Phúc Long */
+    padding: 50px 0 60px 0;
+    color: #ffffff;
+}
+
+.footer-top .footer-container {
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap; /* Tự co giãn linh hoạt trên các màn hình */
+}
+
+/* Định dạng các cột danh mục chung */
+.footer-column {
+    flex: 1;
+    padding: 0 15px;
+}
+
+/* Cột địa chỉ cần rộng hơn để chứa text dài */
+.footer-column.col-address {
+    flex: 2.2;
+    padding-left: 0; /* Cho text sát lề trái giống ảnh */
+}
+
+/* Cột hội viên dài hơn một chút */
+.footer-column.col-large {
+    flex: 1.5;
+}
+
+/* Tiêu đề mục (ĐỊA CHỈ, CÔNG TY,...) */
+.footer-title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+/* Kiểu text dòng thông tin ở cột địa chỉ */
+.footer-column.col-address p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #e2e8f0;
+}
+
+.footer-column.col-address p strong {
+    color: #ffffff;
+}
+
+.footer-column.col-address p a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-column.col-address p a:hover {
+    text-decoration: underline;
+}
+
+/* Định dạng danh sách link ở các cột còn lại */
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links li a {
+    text-decoration: none;
+    color: #e2e8f0;
+    font-size: 13.5px;
+    transition: color 0.2s ease;
+}
+
+.footer-links li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Hình ảnh chứng nhận Bộ Công Thương */
+.bct-logo {
+    margin-top: 30px;
+}
+
+.bct-logo img {
+    max-width: 150px;
+    height: auto;
+    display: block;
+}
+
+/* --- PHẦN KHỐI DƯỚI (MÀU TRẮNG) --- */
+.footer-bottom {
+    background-color: #ffffff;
+    padding: 20px 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.footer-bottom .footer-container {
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Dòng chữ bản quyền */
+.copyright {
+    font-size: 13.5px;
+    color: #0c513f;
+    font-weight: 500;
+}
+
+/* Khối liên kết mạng xã hội */
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-btn {
+    font-size: 20px;
+    color: #0c513f;
+    text-decoration: none;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.social-btn:hover {
+    color: #15735b;
+    transform: scale(1.1); /* Phóng to nhẹ icon khi hover */
+}

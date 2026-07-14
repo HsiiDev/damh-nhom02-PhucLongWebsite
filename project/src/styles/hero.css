@@ -1,0 +1,45 @@
+.hero {
+  position: relative;
+  max-width: 1280px;
+  margin: 20px auto 0;
+  padding: 0 32px;
+}
+.hero__slides {
+  position: relative;
+  height: 380px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.hero__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateX(24px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  pointer-events: none;
+  background: var(--tint);
+}
+.hero__slide.is-active { opacity: 1; transform: translateX(0); pointer-events: auto; }
+
+.hero__slide a,
+.hero__slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+.hero__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d7d7d7;
+  transition: background 0.2s, width 0.2s;
+}
+.hero__dot.is-active { background: var(--green-700); width: 22px; border-radius: 4px; }

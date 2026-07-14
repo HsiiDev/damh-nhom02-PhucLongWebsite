@@ -1,0 +1,186 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.header__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 32px;
+}
+
+.logo { display: flex; align-items: center; flex-shrink: 0; }
+.logo img { height: 44px; width: auto; display: block; }
+
+.search {
+  flex: 1;
+  max-width: 620px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f3f4f1;
+  border-radius: 999px;
+  padding: 10px 18px;
+  color: var(--muted);
+}
+.search__icon { font-size: 15px; flex-shrink: 0; }
+.search input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: var(--text);
+}
+.search input::placeholder { color: #9aa39a; }
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.delivery-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--tint);
+  color: var(--green-700);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.delivery-btn i { font-size: 15px; }
+
+.icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--green-700);
+}
+.icon-btn i { font-size: 17px; }
+.icon-btn:hover { background: var(--tint); }
+
+.nav {
+  border-top: 1px solid #f0f0f0;
+}
+.nav .nav__list {
+  position: relative;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 14px 32px;
+}
+.nav__list > li {
+  padding-bottom: 14px;
+  margin-bottom: -14px;
+}
+/* Dropdown dang danh sach doc (HỘI VIÊN) can neo theo dung nut kich hoat cua no,
+   khac voi dropdown-menu nhieu cot (can giua theo ca thanh nav ben duoi). */
+.nav__list > li:has(.dropdown-list) {
+  position: relative;
+}
+.nav__list > li > a {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--text);
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.nav__list > li > a:hover,
+.nav__list > li > a.active {
+  color: var(--green-700);
+  border-color: var(--green-700);
+}
+
+/* --- Dropdown menu (MENU, SẢN PHẨM ĐÓNG GÓI, VỀ CHÚNG TÔI) --- */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  display: flex;
+  gap: 32px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  z-index: 60;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+.dropdown-menu--wide { width: 650px; }
+.dropdown-menu--medium { width: 420px; }
+.dropdown-menu--large { width: 900px; }
+
+.nav__list > li.has-dropdown.is-open .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+.dropdown-column { flex: 1; min-width: 0; }
+.dropdown-column__title {
+  color: var(--green-700);
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.dropdown-column__links { display: flex; flex-direction: column; gap: 11px; }
+.dropdown-column__links a {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: var(--text);
+  transition: color 0.15s, transform 0.15s;
+  display: inline-block;
+}
+.dropdown-column__links a:hover {
+  color: var(--green-700);
+  transform: translateX(2px);
+}
+
+/* --- Dropdown don gian dang danh sach doc (HỘI VIÊN) --- */
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 280px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  z-index: 60;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+.nav__list > li.has-dropdown.is-open .dropdown-list {
+  opacity: 1;
+  visibility: visible;
+}
+.dropdown-list__links { display: flex; flex-direction: column; gap: 14px; }
+.dropdown-list__links a {
+  font-size: 13.5px;
+  color: var(--text);
+  line-height: 1.4;
+  transition: color 0.15s;
+}
+.dropdown-list__links a:hover { color: var(--green-700); }

@@ -1,0 +1,250 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+/* --- ĐỊNH DẠNG CHUNG CHO HEADER --- */
+.main-header {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+}
+
+/* --- PHẦN TOP HEADER --- */
+.header-top {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.header-top .header-container {
+    justify-content: flex-start; 
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 55px; 
+    display: block;
+}
+
+.search-box {
+    position: relative;
+    width: 350px;
+    margin-left: 15px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 25px;
+    background-color: #f1f5f9;
+    font-size: 14px;
+    outline: none;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.search-box input::placeholder {
+    color: #94a3b8;
+}
+
+.search-box .search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 20px;
+    margin-left: auto; 
+}
+
+.action-btn {
+    font-size: 22px;
+    color: #0c513f; 
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.action-btn:hover {
+    color: #15735b;
+}
+
+/* --- PHẦN MENU ĐIỀU HƯỚNG --- */
+.header-nav {
+    background-color: #ffffff;
+    padding: 12px 0;
+}
+
+.header-nav .header-container {
+    justify-content: center; 
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 40px; 
+}
+
+/* Điểm neo vị trí chung cho các dropdown */
+.nav-menu > li.has-dropdown {
+    position: relative;
+    padding-bottom: 12px; 
+    margin-bottom: -12px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #555555;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+}
+
+.nav-item:hover,
+.nav-menu > li.has-dropdown:hover .nav-item {
+    color: #0c513f; 
+}
+
+/* --- ĐỊNH DẠNG CHUNG CHO CÁC KHỐI DROPDOWN CHIA CỘT (Menu, Sản phẩm, Về chúng tôi) --- */
+.dropdown-menu {
+    position: absolute;
+    top: 100%; 
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+    z-index: 999;
+    
+    /* Trạng thái ẩn mặc định */
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.25s ease-in-out;
+}
+
+/* Kích thước riêng biệt cho từng loại menu để vừa vặn số cột */
+.menu-medium { width: 450px; }  /* Dành cho Sản phẩm đóng gói */
+.menu-wide { width: 650px; }    /* Dành cho Menu thức uống */
+.menu-large { width: 900px; }   /* Dành cho Về chúng tôi (5 cột rộng rãi) */
+
+/* Kích hoạt hiển thị khi hover chuột */
+.nav-menu > li.has-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown-column {
+    flex: 1;
+    padding: 0 12px;
+}
+
+.column-title {
+    color: #0c513f;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.column-links {
+    list-style: none;
+}
+
+.column-links li {
+    margin-bottom: 10px;
+}
+
+.column-links li a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 13.5px;
+    font-weight: 400;
+    transition: all 0.15s ease;
+    display: inline-block;
+}
+
+.column-links li a:hover {
+    color: #0c513f;
+    font-weight: 500;
+    transform: translateX(2px);
+}
+
+/* --- ĐỊNH DẠNG RIÊNG CHO DROPDOWN HỘI VIÊN (Dạng danh sách hộp nhỏ) --- */
+.dropdown-list {
+    position: absolute;
+    top: 100%;
+    left: 0; /* Đổ xuống thẳng hàng bắt đầu từ mép chữ Hội Viên */
+    background-color: #ffffff;
+    width: 280px; /* Bảng chữ nhật đứng vừa vặn nội dung text dài */
+    padding: 20px;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+    z-index: 999;
+
+    /* Ẩn mặc định */
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.25s ease-in-out;
+}
+
+/* Kích hoạt hiển thị cho menu Hội Viên */
+.nav-menu > li.has-dropdown:hover .dropdown-list {
+    opacity: 1;
+    visibility: visible;
+}
+
+.list-links {
+    list-style: none;
+}
+
+.list-links li {
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+.list-links li:last-child {
+    margin-bottom: 0;
+}
+
+.list-links li a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 13.5px;
+    font-weight: 400;
+    transition: color 0.15s ease;
+    display: block;
+}
+
+.list-links li a:hover {
+    color: #0c513f;
+    font-weight: 500;
+}

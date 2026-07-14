@@ -1,0 +1,209 @@
+/* --- Khởi tạo và thiết lập chuẩn hiện đại --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8faf9;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.faq-container {
+    width: 100%;
+    max-width: 900px;
+    background-color: transparent;
+}
+
+/* --- Thiết kế Header (Tiêu đề & Lượt xem) --- */
+.faq-header {
+    text-align: center;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.view-count {
+    font-size: 13px;
+    color: #8e9491;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+    background-color: #ededed;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.faq-title {
+    color: #00704a;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.title-divider {
+    position: relative;
+    width: 150px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #b3c4be, transparent);
+    margin: 0 auto;
+}
+
+.leaf-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #f8faf9;
+    padding: 0 12px;
+    font-size: 18px;
+    color: #00704a;
+}
+
+/* --- Khối danh sách các câu hỏi thường gặp --- */
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid #e6ecea;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 112, 74, 0.02);
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.faq-item:hover {
+    border-color: #bcccbe;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    transform: translateY(-1px);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 28px;
+    cursor: pointer;
+    user-select: none;
+    background-color: #ffffff;
+    transition: background-color 0.2s ease;
+}
+
+.question-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-right: 20px; /* Tránh text đè sát vào nút bấm */
+}
+
+.icon-q {
+    font-size: 22px;
+    color: #718079;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s ease;
+}
+
+.question-title h2 {
+    font-size: 15.5px;
+    color: #00704a;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.2px;
+}
+
+.arrow-icon {
+    font-size: 13px;
+    color: #9cb0a6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #f3f6f5;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s, color 0.3s;
+    flex-shrink: 0; /* Không cho icon bị bóp méo khi tiêu đề quá dài */
+}
+
+.faq-question:hover .icon-q {
+    color: #00704a;
+}
+.faq-question:hover .arrow-icon {
+    background-color: #00704a;
+    color: #ffffff;
+}
+
+/* --- KỸ THUẬT ĐÓNG MỞ BẰNG DISPLAY GRID (Giải quyết triệt để lỗi khựng) --- */
+.faq-answer {
+    display: grid;
+    grid-template-rows: 0fr; /* Mặc định ẩn bằng cách ép dòng grid về 0 */
+    transition: grid-template-rows 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: #fafcfb;
+}
+
+/* Sub-container bắt buộc để trình duyệt tính toán được độ cao động ẩn/hiện */
+.answer-wrapper {
+    overflow: hidden;
+}
+
+.answer-content {
+    padding: 0 28px 24px 72px;
+    font-size: 14.5px;
+    color: #4d5753;
+    line-height: 1.7;
+}
+
+.answer-content p {
+    margin-bottom: 8px;
+}
+.answer-content p:last-child {
+    margin-bottom: 0;
+}
+
+.answer-content a {
+    color: #00704a;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px dashed #00704a;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.answer-content a:hover {
+    color: #004d33;
+    border-bottom-style: solid;
+}
+
+.answer-content strong {
+    color: #1a201e;
+    font-weight: 600;
+}
+
+/* --- Trạng thái Active khi được kích hoạt mở --- */
+.faq-item.active {
+    border-color: #99c2b4;
+    box-shadow: 0 10px 25px rgba(0, 112, 74, 0.06);
+}
+
+.faq-item.active .arrow-icon {
+    transform: rotate(180deg); /* Xoay mượt mà 180 độ */
+    background-color: #00704a;
+    color: #ffffff;
+}
+
+.faq-item.active .faq-answer {
+    grid-template-rows: 1fr; /* Trượt mở khớp 100% chính xác theo nội dung bên trong */
+}

@@ -1,0 +1,183 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* Khung bọc toàn bộ nội dung căn giữa màn hình */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    padding: 20px 40px;
+}
+
+/* --- LƯỢT XEM (MẮT) --- */
+.view-count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #888888;
+    margin-bottom: 15px;
+    gap: 5px;
+}
+
+.eye-icon {
+    font-size: 14px;
+}
+
+/* --- TIÊU ĐỀ CHÍNH --- */
+.main-title {
+    color: #0c513f; /* Màu xanh lá đặc trưng Phúc Long */
+    font-size: 28px;
+    font-weight: 400; /* Font mỏng hiện đại giống ảnh */
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/* --- HỌA TIẾT ĐƯỜNG KẺ VÀ CHIẾC LÁ --- */
+.divider-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.divider-container .line {
+    flex: 1;
+    max-width: 150px;
+    height: 1px;
+    background-color: #cccccc;
+}
+
+.divider-container .leaf-icon {
+    margin: 0 15px;
+    display: flex;
+    align-items: center;
+}
+
+.divider-container .leaf-icon svg {
+    fill: #555555;
+}
+
+/* --- THANH TABS DIỀU HƯỚNG --- */
+.tabs-container {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 30px;
+    gap: 30px;
+    overflow-x: auto; /* Cuộn ngang nếu màn hình nhỏ */
+    white-space: nowrap;
+    padding-bottom: 1px;
+}
+
+.tab-item {
+    text-decoration: none;
+    color: #444444;
+    font-size: 14px;
+    font-weight: 500;
+    padding-bottom: 10px;
+    position: relative;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+/* Tab hoạt động có đường gạch chân màu xanh đậm */
+.tab-item.active {
+    color: #0c513f;
+    border-bottom: 2px solid #0c513f;
+}
+
+.tab-item:hover {
+    color: #0c513f;
+}
+
+/* --- CÁC PHÂN ĐOẠN --- */
+.method-section {
+    margin-bottom: 50px;
+}
+
+/* Tiêu đề của từng phương pháp */
+.section-title {
+    color: #0c513f;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* --- ĐỊNH DẠNG ĐOẠN VĂN --- */
+.paragraph {
+    font-size: 14px;
+    color: #333333;
+    line-height: 1.8;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+/* Danh sách dòng văn bản của phần Pour Over (không thụt lề, xuống dòng trực tiếp) */
+.list-item {
+    font-size: 14px;
+    color: #333333;
+    line-height: 1.8;
+    margin-bottom: 2px;
+    text-align: justify;
+}
+
+.margin-top-15 {
+    margin-top: 15px;
+}
+
+/* --- ĐỊNH DẠNG HÌNH ẢNH --- */
+.article-image {
+    width: 100%;
+    margin: 25px 0;
+    overflow: hidden;
+}
+
+.article-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    max-height: 550px;
+}
+
+/* --- RESPONSIVE CHO THIẾT BỊ DI ĐỘNG --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px 20px;
+    }
+
+    .main-title {
+        font-size: 22px;
+    }
+
+    .tabs-container {
+        gap: 15px;
+    }
+
+    .tab-item {
+        font-size: 12px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    .paragraph, .list-item {
+        font-size: 13px;
+    }
+}

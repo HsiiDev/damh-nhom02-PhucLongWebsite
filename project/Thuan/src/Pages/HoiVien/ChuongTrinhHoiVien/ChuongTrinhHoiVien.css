@@ -1,0 +1,377 @@
+/* --- Reset & Base Styles --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fcfdfd;
+    color: #4a5450;
+    line-height: 1.7;
+    padding: 50px 20px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.membership-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.04);
+    padding: 40px;
+    border: 1px solid #f0f4f2;
+}
+
+/* --- Header Thiết Kế Chuẩn Phúc Long --- */
+.membership-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.main-title {
+    color: #00704a; /* Màu xanh thương hiệu */
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+}
+
+/* Thanh gạch ngang và icon chiếc lá tối giản */
+.title-divider {
+    position: relative;
+    width: 200px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #b3c4be, transparent);
+    margin: 0 auto;
+}
+
+.leaf-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 0 15px;
+    font-size: 20px;
+    color: #00704a;
+}
+
+/* --- Menu Tabs dạng phẳng, tinh tế --- */
+.membership-tabs {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #e9e9e9;
+    margin-bottom: 40px;
+    overflow-x: auto;
+    scrollbar-width: none; /* Ẩn scrollbar trên Firefox */
+}
+
+.membership-tabs::-webkit-scrollbar {
+    display: none; /* Ẩn scrollbar trên Chrome, Safari */
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    outline: none;
+    padding: 15px 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #555555;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    position: relative;
+    letter-spacing: 0.5px;
+}
+
+.tab-btn:hover {
+    color: #00704a;
+}
+
+/* Đường gạch dưới Tab đang chọn */
+.tab-btn.active {
+    color: #00704a;
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #00704a;
+    border-radius: 3px 3px 0 0;
+}
+
+/* --- Hiển thị Nội dung Tab --- */
+.tab-contents {
+    position: relative;
+}
+
+.tab-pane {
+    display: none;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.tab-pane.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Định dạng văn bản chung --- */
+.section-title {
+    color: #00704a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: 0.3px;
+    border-left: 4px solid #00704a;
+    padding-left: 12px;
+}
+
+.sub-section-title {
+    color: #1a201e;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 30px 0 15px 0;
+}
+
+.content-text p {
+    margin-bottom: 16px;
+    text-align: justify;
+    font-size: 15px;
+}
+
+.content-text strong {
+    color: #111;
+}
+
+.content-text a {
+    color: #00704a;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px dashed #00704a;
+    transition: color 0.2s;
+}
+
+.content-text a:hover {
+    color: #004d33;
+    border-bottom-style: solid;
+}
+
+/* --- Danh sách Style Đẹp mắt --- */
+.styled-list {
+    list-style: none;
+    margin: 15px 0 25px 5px;
+}
+
+.styled-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+    font-size: 14.5px;
+}
+
+.styled-list li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #00704a;
+    font-size: 14px;
+}
+
+/* Khung highlight thông tin quan trọng */
+.highlight-box {
+    background-color: #f1f7f4;
+    border-left: 4px solid #00704a;
+    padding: 16px 20px;
+    border-radius: 4px 8px 8px 4px;
+    margin: 25px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #2b5c46;
+}
+
+.highlight-box i {
+    font-size: 18px;
+    color: #00704a;
+}
+
+.highlight-box.alert {
+    background-color: #fff9f3;
+    border-left-color: #e67e22;
+    color: #7f4f24;
+}
+
+/* --- Khung thông tin liên hệ --- */
+.contact-card {
+    background-color: #fafbfc;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 24px;
+    margin-top: 30px;
+}
+
+.contact-card p {
+    margin-bottom: 10px;
+    font-size: 14.5px;
+}
+
+.contact-card i {
+    width: 20px;
+    color: #00704a;
+    margin-right: 8px;
+}
+
+/* --- Bảng Hạng Thành Viên --- */
+.membership-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 14.5px;
+}
+
+.membership-table th, 
+.membership-table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eef2f0;
+}
+
+.membership-table th {
+    background-color: #f7fbf9;
+    color: #00704a;
+    font-weight: 600;
+}
+
+.rank-member { color: #555555; }
+.rank-vip { color: #e67e22; }
+.rank-diamond { color: #2980b9; }
+
+/* --- Thiết kế Ưu Đãi theo Hạng Thẻ --- */
+.font-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.benefit-card {
+    border-radius: 10px;
+    padding: 24px;
+    border-left: 5px solid;
+    background-color: #fafcfb;
+}
+
+.benefit-card.member {
+    border-left-color: #9cb0a6;
+    background-color: #fcfdfd;
+}
+
+.benefit-card.vip {
+    border-left-color: #f39c12;
+    background-color: #fffdf9;
+}
+
+.benefit-card.diamond {
+    border-left-color: #3498db;
+    background-color: #f4faff;
+}
+
+.benefit-card h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.benefit-card.member h3 { color: #52635a; }
+.benefit-card.vip h3 { color: #d35400; }
+.benefit-card.diamond h3 { color: #2980b9; }
+
+.benefit-card ul {
+    list-style-type: none;
+}
+
+.benefit-card li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.benefit-card li::before {
+    content: "•";
+    position: absolute;
+    left: 5px;
+    font-size: 16px;
+}
+
+.benefit-card.member li::before { color: #9cb0a6; }
+.benefit-card.vip li::before { color: #f39c12; }
+.benefit-card.diamond li::before { color: #3498db; }
+
+/* --- Tiến Trình Duy Trì Hạng --- */
+.maintenance-flow {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.flow-step {
+    flex: 1;
+    background-color: #fafcfb;
+    border: 1px solid #eef2f0;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.flow-step h4 {
+    color: #00704a;
+    font-size: 16px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e6ecea;
+    padding-bottom: 8px;
+}
+
+.flow-step p {
+    font-size: 13.5px;
+    color: #66706b;
+}
+
+/* --- Responsive (Tương thích Mobile) --- */
+@media (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .membership-container {
+        padding: 20px;
+    }
+
+    .main-title {
+        font-size: 22px;
+    }
+
+    .membership-tabs {
+        gap: 15px;
+    }
+
+    .tab-btn {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+    .maintenance-flow {
+        flex-direction: column;
+    }
+}

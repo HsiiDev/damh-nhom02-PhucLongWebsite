@@ -1,0 +1,143 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Khung ngoài tạo khoảng cách bao bọc */
+.contact-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    padding: 10px;
+}
+
+/* --- HỘP THÔNG TIN LIÊN HỆ (ĐỔ BÓNG, BO GÓC) --- */
+.contact-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; /* Bo góc mềm mại như hình mẫu */
+    padding: 45px 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Đổ bóng nhẹ tinh tế */
+}
+
+/* --- TIÊU ĐỀ CHÍNH --- */
+.contact-title {
+    color: #007A43; /* Màu xanh lá Phúc Long chuẩn xác */
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 1.5px;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+/* --- DANH SÁCH THÔNG TIN CHÍNH --- */
+.contact-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.contact-list > li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333333;
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 20px;
+    text-align: justify;
+}
+
+/* Gạch đầu dòng tròn nhỏ cho danh sách chính */
+.contact-list > li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* In đậm tiêu đề thông tin */
+.contact-list strong {
+    font-weight: 700;
+    color: #222222;
+}
+
+/* Làm nổi bật số hotline */
+.highlight-text {
+    font-weight: 500;
+}
+
+/* --- DANH SÁCH PHỤ (EMAIL) --- */
+.email-section {
+    margin-bottom: 0 !important;
+}
+
+.sub-contact-list {
+    list-style-type: none;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.sub-contact-list li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #333333;
+    margin-bottom: 6px;
+    position: relative;
+    padding-left: 15px;
+}
+
+/* Dấu tròn rỗng cho danh sách con cấp 2 */
+.sub-contact-list li::before {
+    content: "◦";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    color: #333333;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Link Email màu xanh nước biển đặc trưng */
+.sub-contact-list a {
+    color: #009688;
+    text-decoration: none;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.sub-contact-list a:hover {
+    color: #007A43;
+    text-decoration: underline;
+}
+
+/* --- RESPONSIVE TRÊN DI ĐỘNG --- */
+@media (max-width: 768px) {
+    .contact-box {
+        padding: 30px 20px;
+    }
+
+    .contact-title {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .contact-list > li, 
+    .sub-contact-list li {
+        font-size: 13.5px;
+        line-height: 1.7;
+    }
+}

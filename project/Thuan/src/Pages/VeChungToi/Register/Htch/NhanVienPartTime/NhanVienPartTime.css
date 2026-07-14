@@ -1,0 +1,263 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f7f9fa;
+    color: #333333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Khung bọc toàn bộ trang tuyển dụng */
+.recruitment-container {
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* Khối nội dung lớn (Bo góc, đổ bóng màu trắng) */
+.recruitment-wrapper {
+    background-color: #ffffff;
+    border: 1px solid #e1e8ed;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* --- HỘP TIÊU ĐỀ CÔNG VIỆC CHÍNH --- */
+.job-header {
+    background-color: #0c513f; /* Màu xanh lá Phúc Long chủ đạo */
+    padding: 30px 40px;
+    border-bottom: 4px solid #13775d;
+    position: relative;
+}
+
+.view-meta {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.job-title {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Khối nội dung văn bản bên dưới */
+.job-content {
+    padding: 40px;
+}
+
+/* --- TIÊU ĐỀ CÁC MỤC MÀU XANH LÁ CÂY VÀ CHỮ IN HOA --- */
+.content-heading {
+    color: #0c513f;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.content-heading:first-of-type {
+    margin-top: 0;
+}
+
+.content-heading.text-danger {
+    color: #0c513f; /* Giữ màu xanh đồng bộ chữ Lưu ý */
+    text-transform: none; /* Giữ chữ viết thường "Lưu ý" */
+}
+
+.content-heading.text-center {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* --- DANH SÁCH DẤU CHẤM TRÒN --- */
+.bullet-list {
+    list-style-type: none;
+    padding-left: 5px;
+    margin-bottom: 25px;
+}
+
+.bullet-list li {
+    font-size: 15px;
+    color: #444444;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+    text-align: justify;
+}
+
+.bullet-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #333333; /* Dấu chấm màu tối giản như ảnh mẫu */
+    font-size: 16px;
+}
+
+/* Định dạng dòng chữ thường */
+.info-text {
+    font-size: 15px;
+    color: #444444;
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+/* Link màu xanh dương có gạch chân */
+.job-link {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.email-highlight {
+    font-weight: 700;
+    color: #222222;
+}
+
+/* Đường chia cắt giữa nội dung bài viết và Form */
+.form-divider {
+    height: 1px;
+    background-color: #e8e8e8;
+    margin: 40px 0 20px 0;
+}
+
+/* --- CẤU TRÚC FORM ĐĂNG KÝ TRỰC TUYẾN --- */
+.application-form {
+    background-color: #f9fbfb;
+    border: 1px solid #e6eeec;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.application-form label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #444444;
+    margin-bottom: 8px;
+}
+
+.application-form label .required {
+    color: #d32f2f;
+}
+
+/* Thiết kế Input, Select và Textarea */
+.application-form input[type="text"],
+.application-form input[type="tel"],
+.application-form input[type="email"],
+.application-form select,
+.application-form textarea {
+    padding: 12px 15px;
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #333333;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+}
+
+.application-form input[type="file"] {
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.application-form input:focus,
+.application-form select:focus,
+.application-form textarea:focus {
+    border-color: #0c513f;
+    box-shadow: 0 0 0 3px rgba(12, 81, 63, 0.1);
+}
+
+/* --- NÚT GỬI THÔNG TIN FORM --- */
+.form-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.submit-btn {
+    background-color: #0c513f;
+    color: #ffffff;
+    border: none;
+    padding: 14px 40px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.submit-btn:hover {
+    background-color: #093d2f;
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+/* --- THIẾT BỊ DI ĐỘNG RESPONSIVE --- */
+@media (max-width: 768px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .job-header {
+        padding: 20px;
+    }
+
+    .job-title {
+        font-size: 22px;
+    }
+
+    .job-content {
+        padding: 20px;
+    }
+
+    .content-heading {
+        font-size: 17px;
+    }
+
+    .bullet-list li, .info-text {
+        font-size: 14px;
+    }
+
+    .application-form {
+        padding: 20px 15px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    
+    .submit-btn {
+        width: 100%;
+        padding: 12px;
+    }
+}

@@ -1,0 +1,190 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* Khung chứa rộng rãi, tạo lề thoải mái như giao diện PC */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    padding: 20px 40px;
+}
+
+/* --- TIÊU ĐỀ CHÍNH --- */
+.main-title {
+    color: #0c513f; /* Màu xanh đặc trưng thương hiệu */
+    font-size: 32px;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+/* --- HỌA TIẾT TRANG TRÍ --- */
+.divider-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 35px;
+    width: 100%;
+}
+
+.divider-container .line {
+    flex: 1;
+    max-width: 150px;
+    height: 1px;
+    background-color: #cccccc;
+}
+
+.divider-container .leaf-icon {
+    margin: 0 20px;
+    display: flex;
+    align-items: center;
+}
+
+/* --- TABS ĐIỀU HƯỚNG --- */
+.tabs-container {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 40px;
+    gap: 35px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 1px;
+}
+
+/* Ẩn thanh cuộn trên các trình duyệt để giữ thẩm mỹ */
+.tabs-container::-webkit-scrollbar {
+    display: none;
+}
+.tabs-container {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.tab-item {
+    text-decoration: none;
+    color: #444444;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 12px;
+    letter-spacing: 0.5px;
+    transition: color 0.2s ease;
+}
+
+.tab-item.active {
+    color: #0c513f;
+    border-bottom: 2px solid #0c513f;
+}
+
+.tab-item:hover {
+    color: #0c513f;
+}
+
+/* --- ĐỊNH DẠNG SECTION NỘI DUNG --- */
+.info-section {
+    margin-bottom: 45px;
+}
+
+/* Tiêu đề 1.1, 1.2, 1.3... */
+.section-title {
+    color: #0c513f;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Đoạn văn miêu tả lịch sử */
+.paragraph {
+    font-size: 14.5px;
+    color: #333333;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Làm đậm chữ nổi bật mốc thời gian */
+.paragraph strong {
+    font-weight: 700;
+    color: #111111;
+}
+
+/* --- DANH SÁCH SỐ THỨ TỰ (1, 2, 3...) --- */
+.ordered-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.ordered-list li {
+    font-size: 14.5px;
+    color: #333333;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+/* --- DANH SÁCH DẤU CHẤM TRÒN CỦA PHẦN 1.5 --- */
+.bullet-list {
+    list-style-type: none;
+    padding-left: 15px;
+}
+
+.bullet-list li {
+    font-size: 14.5px;
+    color: #333333;
+    line-height: 1.8;
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.bullet-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #333333;
+    font-size: 16px;
+}
+
+/* --- RESPONSIVE TRÊN THIẾT BỊ DI ĐỘNG --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px 20px;
+    }
+
+    .main-title {
+        font-size: 24px;
+    }
+
+    .tabs-container {
+        gap: 20px;
+        padding-bottom: 5px;
+    }
+
+    .tab-item {
+        font-size: 13px;
+    }
+
+    .section-title {
+        font-size: 19px;
+        margin-bottom: 15px;
+    }
+
+    .paragraph, .ordered-list li, .bullet-list li {
+        font-size: 13.5px;
+        line-height: 1.7;
+    }
+}

@@ -1,0 +1,159 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Khung lớn ngoài cùng bo góc, đổ bóng nhẹ bọc toàn bộ nội dung */
+.htch-container {
+    width: 100%;
+    max-width: 1160px;
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* --- GRID LAYOUT CHỨA 4 THẺ TRÊN 1 HÀNG --- */
+.grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+/* --- THIẾT KẾ CHI TIẾT THẺ (CARD ITEM) --- */
+.card-item {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Khung ảnh tỉ lệ vàng */
+.card-image {
+    width: 100%;
+    aspect-ratio: 1.15 / 1; /* Căn chỉnh tỉ lệ ảnh chuẩn chữ nhật ngang */
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Lượt xem (Metadata) */
+.card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 10px 15px;
+    font-size: 13px;
+    color: #888888;
+    border-bottom: 1px solid #f0f0f0;
+    gap: 5px;
+}
+
+.card-meta .eye-icon {
+    font-size: 14px;
+}
+
+/* Tiêu đề công việc/cửa hàng */
+.card-title {
+    padding: 20px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333333;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+}
+
+/* --- THANH PHÂN TRANG (PAGINATION) --- */
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.page-btn {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 8px;
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    color: #666666;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+/* Trạng thái trang hiện tại (active) mang màu xanh lá Phúc Long nhẹ */
+.page-btn.active {
+    background-color: #f1f8f5;
+    border-color: #0c513f;
+    color: #0c513f;
+}
+
+.page-btn:hover:not([disabled]):not(.active) {
+    border-color: #999999;
+    color: #333333;
+}
+
+.page-btn[disabled] {
+    color: #cccccc;
+    border-color: #e8e8e8;
+    cursor: not-allowed;
+}
+
+/* --- RESPONSIVE TRÊN CÁC THIẾT BỊ --- */
+@media (max-width: 1024px) {
+    .grid-wrapper {
+        grid-template-columns: repeat(2, 1fr); /* 2 cột trên Tablet */
+    }
+}
+
+@media (max-width: 600px) {
+    .htch-container {
+        padding: 15px;
+    }
+    
+    .grid-wrapper {
+        grid-template-columns: 1fr; /* 1 cột trên Mobile */
+        gap: 15px;
+    }
+
+    .card-title {
+        font-size: 13px;
+        padding: 15px 12px;
+    }
+}

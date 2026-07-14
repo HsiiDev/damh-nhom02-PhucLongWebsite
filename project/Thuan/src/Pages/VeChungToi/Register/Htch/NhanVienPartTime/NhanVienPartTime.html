@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuyển Dụng Nhân Viên Part Time - Phúc Long</title>
+    <!-- Nhúng Font chữ Roboto hệ thống -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="NhanVienPartTime.css">
+    <link rel="stylesheet" href="../../../../../../../shared/layout.css">
+</head>
+<body>
+
+    <main class="recruitment-container">
+        <div class="recruitment-wrapper">
+            
+            <!-- Hộp tiêu đề lớn vị trí công việc -->
+            <div class="job-header">
+                <div class="view-meta">👁 16666</div>
+                <h1 class="job-title">NHÂN VIÊN PART TIME</h1>
+            </div>
+
+            <!-- Khối nội dung chi tiết bài đăng -->
+            <div class="job-content">
+                
+                <!-- MÔ TẢ CÔNG VIỆC -->
+                <h2 class="content-heading">MÔ TẢ CÔNG VIỆC</h2>
+                <ul class="bullet-list">
+                    <li>Bán sản phẩm trà/cafe, dọn dẹp vệ sinh cửa hàng, hỗ trợ khách hàng.</li>
+                    <li>Đứng trực khu vực sản phẩm, khu vực pha chế ra nước, khu vực lầu.</li>
+                    <li>Kiểm đếm hàng hoá, sản phẩm.</li>
+                    <li>Thực hiện theo phân công công việc của Quản lý cửa hàng / Giám sát ca.</li>
+                    <li>Làm việc linh động/xoay ca theo sắp xếp của Quản lý (ca sáng: 7h-12h, ca chiều: 12h-17h, ca tối: 17h-23h)</li>
+                </ul>
+
+                <!-- YÊU CẦU -->
+                <h2 class="content-heading">YÊU CẦU</h2>
+                <ul class="bullet-list">
+                    <li>Ưu tiên có kinh nghiệm 6-12 tháng trong ngành dịch vụ, Bán hàng, F&B... , chịu được áp lực công việc.</li>
+                    <li>Nhanh nhẹn, vui vẻ, siêng năng, hoạt bát, thích giao tiếp và làm việc trong môi trường dịch vụ F&B, phục vụ nhà hàng/khách sạn.</li>
+                    <li>Ngoại hình cân đối, dễ nhìn.</li>
+                    <li>Yêu cầu xoay ca linh động sáng/ chiều/ tối</li>
+                </ul>
+
+                <!-- QUYỀN LỢI -->
+                <h2 class="content-heading">QUYỀN LỢI</h2>
+                <ul class="bullet-list">
+                    <li>Mức lương từ hấp dẫn (chưa bao gồm phụ cấp, thưởng doanh thu)</li>
+                    <li>Ưu đãi nước uống công ty 50%</li>
+                    <li>Được đào tạo nghiệp vụ</li>
+                    <li>Lương tháng 13, thưởng thành tích cuối năm</li>
+                </ul>
+
+                <!-- ỨNG TUYỂN -->
+                <h2 class="content-heading">ỨNG TUYỂN</h2>
+                <p class="info-text">- Điền thông tin ứng tuyển tại: <a href="https://bit.ly/UTPLH" target="_blank" class="job-link">https://bit.ly/UTPLH</a></p>
+                <p class="info-text">- Gửi CV về: <strong class="email-highlight">tuyendunghtch@phuclong.masangroup.com</strong></p>
+
+                <!-- LƯU Ý -->
+                <h2 class="content-heading text-danger">Lưu ý</h2>
+                <p class="info-text">- P.Tuyển dụng sẽ liên hệ mời phỏng vấn hồ sơ phù hợp yêu cầu tuyển dụng qua email/ điện thoại.</p>
+                <p class="info-text">- Chúng tôi không thu bất kỳ phí nào của ứng viên.</p>
+
+                <!-- ================= KHU VỰC FORM ĐĂNG KÝ TRỰC TUYẾN ================= -->
+                <div class="form-divider"></div>
+                <h2 class="content-heading text-center">ỨNG TUYỂN TRỰC TUYẾN NHANH</h2>
+                
+                <form class="application-form" onsubmit="event.preventDefault();">
+                    
+                    <div class="form-group">
+                        <label for="fullname">Họ và tên <span class="required">*</span></label>
+                        <input type="text" id="fullname" placeholder="Nhập họ và tên của bạn" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại <span class="required">*</span></label>
+                            <input type="tel" id="phone" placeholder="Nhập số điện thoại" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" placeholder="Nhập địa chỉ email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="shift">Ca làm việc mong muốn Đăng ký <span class="required">*</span></label>
+                            <select id="shift" required>
+                                <option value="" disabled selected>-- Chọn ca làm việc --</option>
+                                <option value="morning">Ca Sáng (7h - 12h)</option>
+                                <option value="afternoon">Ca Chiều (12h - 17h)</option>
+                                <option value="evening">Ca Tối (17h - 23h)</option>
+                                <option value="flexible">Xoay ca linh động</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="cv-file">Đính kèm CV (nếu có)</label>
+                            <input type="file" id="cv-file">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="note">Thông tin bổ sung / Thời gian rảnh cụ thể trong tuần</label>
+                        <textarea id="note" rows="3" placeholder="Ví dụ: Tôi có thể làm được tất cả các ngày trong tuần trừ chiều Thứ 5..."></textarea>
+                    </div>
+
+                    <div class="form-submit">
+                        <button type="submit" class="submit-btn">GỬI THÔNG TIN ỨNG TUYỂN</button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="../../../../../../../shared/include-layout.js"></script>
+</body>
+</html>

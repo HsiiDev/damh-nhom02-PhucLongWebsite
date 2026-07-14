@@ -1,0 +1,87 @@
+/* Thiết lập chung và Reset trình duyệt */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fcfcfc;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Khung chứa bo góc nhẹ */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    border: 1px solid #f0f0f0;
+}
+
+/* Tiêu đề màu xanh lá thương hiệu Phúc Long */
+.main-title {
+    color: #00704a; /* Màu xanh lá Phúc Long đặc trưng */
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Khung cuộn ngang mượt mà cho bảng khi xem trên điện thoại */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Định dạng bảng */
+.store-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    line-height: 1.5;
+    text-align: left;
+    border: 1px solid #d3d3d3;
+}
+
+/* Header của bảng màu xám như trong hình */
+.store-table th {
+    background-color: #9e9e9e; /* Màu xám đậm */
+    color: #ffffff;
+    font-weight: 500;
+    padding: 12px 10px;
+    text-align: left;
+    border: 1px solid #b0b0b0;
+    vertical-align: middle;
+}
+
+/* Định dạng các ô dữ liệu body */
+.store-table td {
+    padding: 12px 10px;
+    border: 1px solid #e0e0e0;
+    color: #4a4a4a;
+    vertical-align: middle;
+}
+
+/* Căn giữa cột thứ tự (TT) */
+.store-table td:first-child,
+.store-table th:first-child {
+    text-align: center;
+}
+
+/* Hiệu ứng di chuột đổi màu hàng (Hover effect) */
+.store-table tbody tr:hover {
+    background-color: #f7f9f8;
+}
+
+/* Đường viền kẻ mờ giữa các hàng */
+.store-table tbody tr {
+    border-bottom: 1px solid #eeeeee;
+}

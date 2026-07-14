@@ -1,0 +1,108 @@
+/* --- RESET CSS CƠ BẢN --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #ffffff; /* Nền trắng trơn toàn trang giống ảnh mẫu */
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Khung bọc giới hạn nội dung trung tâm của bài viết */
+.content-container {
+    width: 100%;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #ffffff;
+}
+
+/* Độ rộng tối đa của vùng hiển thị văn bản (khoảng 1100px) giúp bài viết cân đối và dễ đọc */
+.article-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    background-color: #ffffff;
+    /* Nếu bạn muốn tạo viền bo tròn đổ bóng nhẹ bao quanh khung trắng như hình 1: */
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* --- TIÊU ĐỀ CHÍNH --- */
+.main-title {
+    color: #0c513f; /* Màu xanh lá cây thương hiệu đặc trưng của Phúc Long */
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* --- TIÊU ĐỀ PHÂN ĐOẠN (H2) --- */
+.section-title {
+    color: #007042; /* Màu xanh lá tươi hơn một chút dành cho sub-headline */
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* --- ĐỊNH DẠNG ĐOẠN VĂN BẢN (P) --- */
+.paragraph {
+    font-size: 15px;
+    color: #4a4a4a; /* Màu xám đậm giúp đọc text dễ chịu, không bị quá sắc nét */
+    text-align: justify; /* Căn đều hai bên lề giống như giao diện trang gốc */
+    margin-bottom: 20px;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+/* --- ĐỊNH DẠNG KHỐI CHỨA HÌNH ẢNH --- */
+.article-section {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.article-image {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    border-radius: 4px; /* Bo cạnh nhẹ ở các góc ảnh */
+}
+
+.article-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    max-height: 600px; /* Giới hạn chiều cao ảnh để tránh chiếm quá nhiều không gian cuộn trang */
+}
+
+/* --- RESPONSIVE CHO DI ĐỘNG --- */
+@media (max-width: 768px) {
+    .article-wrapper {
+        padding: 20px 15px;
+    }
+    
+    .main-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        margin-top: 25px;
+    }
+    
+    .paragraph {
+        font-size: 14px;
+    }
+}
